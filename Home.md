@@ -33,3 +33,7 @@ If you don't know them, I recommend reading through this guide: https://www.ches
 # Credits:
 - ReDeL#1892 on Discord
   - help with shading for the pieces
+
+# Ideas for the future:
+- Time controls and configuration before the game starts
+- A button to upload a completed game to lichess.org for analysis
