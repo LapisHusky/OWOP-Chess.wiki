@@ -1,7 +1,7 @@
 This is the wiki for OWOP Chess, a bot built by Lapis#7110 on Discord.
 
 **To use this bot, you need a basic understanding of the rules of chess!**
-If you don't know them, I recommend reading through this guide: (https://www.chess.com/learn-how-to-play-chess)
+If you don't know them, I recommend reading through this guide: https://www.chess.com/learn-how-to-play-chess
 
 ## Basic Usage
 - "Pressing" and "clicking" is done by placing any colored pixel. The OWOP cursor tool is recommended.
