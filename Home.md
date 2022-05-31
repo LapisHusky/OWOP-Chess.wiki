@@ -30,10 +30,10 @@ If you don't know them, I recommend reading through this guide: https://www.ches
   - Otherwise, a green checkmark will appear on that player's side to indicate the offer. If the opponent also presses the button, the game ends.
   - If you're lonely and playing both sides, the game immediately ends when you press the button.
 
-# Credits:
+### Credits:
 - ReDeL#1892 on Discord
   - help with shading for the pieces
 
-# Ideas for the future:
+### Ideas for the future:
 - Time controls and configuration before the game starts
 - A button to upload a completed game to lichess.org for analysis
