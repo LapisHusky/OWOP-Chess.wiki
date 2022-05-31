@@ -29,3 +29,7 @@ If you don't know them, I recommend reading through this guide: https://www.ches
   - If you're able to claim a draw, by the [50-move rule](https://en.wikipedia.org/wiki/Fifty-move_rule) or [threefold repitition](https://en.wikipedia.org/wiki/Threefold_repetition), the game will immediately end when either player clicks the "Offer Draw" button.
   - Otherwise, a green checkmark will appear on that player's side to indicate the offer. If the opponent also presses the button, the game ends.
   - If you're lonely and playing both sides, the game immediately ends when you press the button.
+
+# Credits:
+- ReDeL#1892 on Discord
+  - help with shading for the pieces
